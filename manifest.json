@@ -1,0 +1,7 @@
+{
+  "name": "ControllingCompany",
+  "version_number": "0.1.20",
+  "website_url": "",
+  "description": "Dead crewmates hunt survivors as one of eight native enemies from the current moon. Install on all clients.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2100"]
+}
